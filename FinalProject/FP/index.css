@@ -1,0 +1,126 @@
+/* shared page edits */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /*style*/
+    background-color: aliceblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /*box*/
+}
+
+#headnav {
+    display: flex;
+    background-color: #f3e9dd;
+}
+
+header {
+    /*style*/
+    font-style: oblique;
+    font-size: xx-small;
+
+    /*box*/
+    padding: 15px;
+}
+
+/*NAV BARRRR*/
+
+nav {
+    /* box */
+    padding: 15px;
+
+    /* style */
+
+    /*display*/
+    display: flex;
+}
+
+#on {
+    color: azure;
+}
+
+nav a {
+    /*style*/
+    text-decoration: none;
+    color: #6b4e3d;
+    font-size:small;
+
+    /*box*/
+    padding: 10px;
+}
+
+nav a:hover {
+    color: azure;
+
+}
+
+footer {
+    /*style*/
+
+    /*box*/
+    padding: 20px;
+}
+
+
+/*INDEX*/
+.sect {
+    /* This part is for the alignment to put h2 titles next to the paragraphs */
+    display: flex;
+}
+
+.sect h1, .sect h2 {
+    align-items: left;
+}
+
+/*Top Section*/
+
+#title, #title h2, #title hr, #title p {
+    /*style*/
+    font-size: larger;
+
+    /*box*/
+    margin: 10px;
+}
+
+#title {
+    padding: 30px;
+}
+
+/*Bottom Section*/
+
+#breaker {
+    /*style*/
+    background-color: #6b4e3d;
+    color: white;
+    /*box*/
+    padding: 20px;
+}
+
+.opp, .opp h1, .opp p {
+    /*alginment*/
+    display: flex;
+
+    /*style*/
+    background-color: #f3e9dd;
+
+    /*box*/
+    padding: 30px;
+}
+
+.even, .even h1, .even p{
+    
+    /*alginment*/
+    display: flex;
+
+    /*style*/
+    background-color: aliceblue;
+
+    /*box*/
+    padding: 30px;
+}
+
+/* page 1 classes and id edits */
+
+header {}
