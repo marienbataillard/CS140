@@ -78,14 +78,14 @@ footer {
 
 #title, #title h2, #title hr, #title p {
     /*style*/
-    font-size: larger;
+    font-size: xx-large;
 
     /*box*/
     margin: 10px;
 }
 
 #title {
-    padding: 30px;
+    padding: 50px;
 }
 
 /*Bottom Section*/

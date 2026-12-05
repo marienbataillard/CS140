@@ -1,0 +1,64 @@
+/*Top Section*/
+
+.tlign h1{
+    /*alignment*/
+    text-align: center;
+}
+
+/*title for sects*/
+
+.sect1 h2{
+    /*style*/
+    font-size: xxx-large;
+
+    /*align*/
+    text-align: center;
+
+    /*box*/
+    margin: 10px;
+}
+
+.sect1 p {
+    text-align: right;
+}
+
+/*sect align*/
+
+.sect1 {
+    flex-direction: column;
+}
+
+/*CONTENT*/
+.content {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/*Title Areas*/
+.titlee {
+    flex-direction: column;
+}
+
+/*IMAGES*/
+.images {
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+/*CARDS*/
+
+.cards figcaption {
+    width: 200px;
+    font-size: xx-small;
+    text-align: center;
+}
+
+/*cards*/
+
+.cards {
+    margin: 10px;
+}
+
+
+
+
