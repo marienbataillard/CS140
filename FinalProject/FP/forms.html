@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -22,6 +23,36 @@
         </nav>
     </div>
     <main>
+        <form action="form.html">
+            <fieldset>
+                <legend>Contact Us</legend>
+                <div class="fullname">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" name="fullname" id="fullname">
+                </div>
+
+                <div class="topsect">
+                    <label for="email">Email: </label>
+                    <input type="email" name="email" id="email">
+                </div>
+
+                <div class="yousect"> 
+                   <span class="inquiry">Inquiry type: </span>
+                    <label class="choice"><input type="radio" name="advice" value="inquiry" class="inquiry">Personalised Advice</label>
+                    <label class="choice"><input type="radio" name="general" value="inquiry" class="inquiry">General Questions</label>
+                    <label class="choice"><input type="radio" name="Suggest" value="inquiry" class="inquiry"> Suggestions</label>
+                </div>
+
+                <div class="yousect">
+                    <label for="sugg" class="question">Comment: </label>
+                    <textarea name="sugg" id="sugg"></textarea>
+                </div>
+            </fieldset>
+
+            <div class="yousect">
+                <input type="submit" value="Submit" id="submit">
+            </div>
+        </form>
 
     </main>
     <footer>
