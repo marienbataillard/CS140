@@ -2,6 +2,7 @@
 * {
     margin: 0;
     box-sizing: border-box;
+    text-align: center;
 }
 
 body {
@@ -98,7 +99,7 @@ footer {
     padding: 20px;
 }
 
-.opp, .opp h1, .opp p {
+.opp, .opp h1 {
     /*alginment*/
     display: flex;
 
