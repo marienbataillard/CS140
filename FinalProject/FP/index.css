@@ -13,7 +13,7 @@ body {
 
 #headnav {
     display: flex;
-    background-color: #f3e9dd;
+    background-color: #347965d0;
 }
 
 header {
@@ -44,7 +44,7 @@ nav {
 nav a {
     /*style*/
     text-decoration: none;
-    color: #6b4e3d;
+    color: #054230d0;
     font-size:small;
 
     /*box*/
@@ -92,7 +92,7 @@ footer {
 
 #breaker {
     /*style*/
-    background-color: #6b4e3d;
+    background-color: #347965d0;
     color: white;
     /*box*/
     padding: 20px;
@@ -103,7 +103,7 @@ footer {
     display: flex;
 
     /*style*/
-    background-color: #f3e9dd;
+    background-color: #347965d0;
 
     /*box*/
     padding: 30px;
